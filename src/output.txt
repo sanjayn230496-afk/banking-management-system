@@ -1,0 +1,308 @@
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 1
+Enter customer name: san
+Enter address: A Nagar, Coimbatore
+Enter phone number: 111
+Enter email: san@gmail.com
+Select account type
+1. Savings
+2. Current
+Enter choice: 1
+Enter date of birth (DD/MM/YYYY): 01/01/2001
+Enter initial deposit (min 2000): 5000
+
+Account created successfully.
+Account Number: 1000000000000001
+PIN: 1001
+Name: san
+Account Type: Savings
+Balance: 5000.00
+Opening Time: 10:00 AM
+
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 1
+Enter customer name: shas
+Enter address: B Nagar, Coimbatore
+Enter phone number: 222
+Enter email: shas@gmail.com
+Select account type
+1. Savings
+2. Current
+Enter choice: 2
+Enter date of birth (DD/MM/YYYY): 01/01/2001
+Enter initial deposit (min 2000): 3000
+
+Account created successfully.
+Account Number: 1000000000000002
+PIN: 1002
+Name: shas
+Account Type: Current
+Balance: 3000.00
+Opening Time: 11:00 AM
+
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 1
+Enter customer name: nav
+Enter address: C Nagar, Coimbatore
+Enter phone number: 333
+Enter email: nav@gmail.com
+Select account type
+1. Savings
+2. Current
+Enter choice: 1
+Enter date of birth (DD/MM/YYYY): 01/01/2001
+Enter initial deposit (min 2000): 4000
+
+Account created successfully.
+Account Number: 1000000000000003
+PIN: 1003
+Name: nav
+Account Type: Savings
+Balance: 4000.00
+Opening Time: 12:00 PM
+
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 1
+Enter customer name: sar
+Enter address: D Nagar, Coimbatore
+Enter phone number: 444
+Enter email: sar@gmail.com
+Select account type
+1. Savings
+2. Current
+Enter choice: 2
+Enter date of birth (DD/MM/YYYY): 01/01/2001
+Enter initial deposit (min 2000): 2500
+
+Account created successfully.
+Account Number: 1000000000000004
+PIN: 1004
+Name: sar
+Account Type: Current
+Balance: 2500.00
+Opening Time: 1:00 PM
+
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 7
+
+Account No         Name            Type       Balance    Phone           Email
+1000000000000001   san             Savings    5000.00    111             san@gmail.com
+1000000000000002   shas            Current    3000.00    222             shas@gmail.com
+1000000000000003   nav             Savings    4000.00    333             nav@gmail.com
+1000000000000004   sar             Current    2500.00    444             sar@gmail.com
+Total Accounts: 4
+
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 5
+Enter account number: 1000000000000001
+Enter PIN: 1001
+Enter deposit amount: 1500
+Deposit successful. New Balance: 6500.00
+
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 6
+Enter account number: 1000000000000001
+Enter PIN: 1001
+Enter withdrawal amount: 1000
+Withdrawal successful. Remaining Balance: 5500.00
+
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 8
+Enter account number: 1000000000000001
+Enter PIN: 1001
+
+Trans ID     Type         Amount     Balance    Time
+100000010    Deposit      5000.00    5000.00    10:00 AM
+100000014    Deposit      1500.00    6500.00    2:00 PM
+100000015    Withdrawal   1000.00    5500.00    3:00 PM
+
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 4
+Enter account number: 1000000000000002
+Enter PIN: 1002
+
+Account Number: 1000000000000002
+Customer Name: shas
+Account Type: Current
+Available Balance: 3000.00
+Date of Birth: 01/01/2001
+Contact Number: 222
+Email Address: shas@gmail.com
+Address: B Nagar, Coimbatore
+Opening Time: 11:00 AM
+PIN: ****
+
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 2
+Enter account number: 1000000000000003
+Enter PIN: 1003
+
+UPDATE ACCOUNT DETAILS
+1. Update Customer Name
+2. Update Address
+3. Update Phone Number
+4. Update Email
+5. Update Date of Birth
+6. Update Account Type
+0. Back
+Enter choice: 2
+Enter new address: New C Nagar, Coimbatore
+Record modified successfully.
+
+UPDATE ACCOUNT DETAILS
+1. Update Customer Name
+2. Update Address
+3. Update Phone Number
+4. Update Email
+5. Update Date of Birth
+6. Update Account Type
+0. Back
+Enter choice: 0
+
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 3
+Enter account number: 1000000000000004
+Enter PIN: 1004
+
+Account No: 1000000000000004 | Name: sar | Type: Current | Balance: 2500.00
+Delete this account? (Y/N): n
+Deletion cancelled.
+
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 9
+Records saved successfully.
+
+BANKING MANAGEMENT SYSTEM
+1. Create New Account
+2. Update Account Details
+3. Delete Account
+4. View An Account Details
+5. Deposit Money
+6. Withdraw Money
+7. View All Account Details
+8. Transaction History
+9. Save The Account Details
+0. Exit
+Enter your choice: 0
+Records saved successfully.
+Thank you for using Banking Management System.

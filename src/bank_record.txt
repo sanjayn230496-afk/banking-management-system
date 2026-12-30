@@ -1,0 +1,64 @@
+BANK ACCOUNT RECORDS
+
+Account No         Name            Type       Balance    Phone           Email
+1000000000000001   san             Savings    5500.00    111             san@gmail.com
+1000000000000002   shas            Current    3000.00    222             shas@gmail.com
+1000000000000003   nav             Savings    4000.00    333             nav@gmail.com
+1000000000000004   sar             Current    2500.00    444             sar@gmail.com
+Total Accounts: 4
+
+FULL ACCOUNT DETAILS
+
+Account Number: 1000000000000001
+PIN: 1001
+Name: san
+Address: A Nagar, Coimbatore
+Phone: 111
+Email: san@gmail.com
+DOB: 01/01/2001
+Account Type: Savings
+Balance: 5500.00
+Opening Time: 10:00 AM
+Transactions:
+100000010    Deposit      5000.00    5000.00    10:00 AM
+100000014    Deposit      1500.00    6500.00    2:00 PM
+100000015    Withdrawal   1000.00    5500.00    3:00 PM
+
+Account Number: 1000000000000002
+PIN: 1002
+Name: shas
+Address: B Nagar, Coimbatore
+Phone: 222
+Email: shas@gmail.com
+DOB: 01/01/2001
+Account Type: Current
+Balance: 3000.00
+Opening Time: 11:00 AM
+Transactions:
+100000011    Deposit      3000.00    3000.00    11:00 AM
+
+Account Number: 1000000000000003
+PIN: 1003
+Name: nav
+Address: New C Nagar, Coimbatore
+Phone: 333
+Email: nav@gmail.com
+DOB: 01/01/2001
+Account Type: Savings
+Balance: 4000.00
+Opening Time: 12:00 PM
+Transactions:
+100000012    Deposit      4000.00    4000.00    12:00 PM
+
+Account Number: 1000000000000004
+PIN: 1004
+Name: sar
+Address: D Nagar, Coimbatore
+Phone: 444
+Email: sar@gmail.com
+DOB: 01/01/2001
+Account Type: Current
+Balance: 2500.00
+Opening Time: 1:00 PM
+Transactions:
+100000013    Deposit      2500.00    2500.00    1:00 PM

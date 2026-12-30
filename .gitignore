@@ -1,0 +1,5 @@
+*.o
+outfile
+src/*.o
+src/outfile
+src/customersDetails.dat
